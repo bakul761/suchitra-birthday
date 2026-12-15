@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Suchitra!</title>
+<style>
+:root{--pink:#ffb6d5;--deep:#32183f;--gold:#ffe6a7}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,"Noto Sans Bengali",sans-serif;color:#fff;background:radial-gradient(circle at 20% 10%,#6d3d83 0,#32183f 45%,#160f2b 100%);overflow-x:hidden}
+canvas{position:fixed;inset:0;pointer-events:none;z-index:0}.wrap{position:relative;z-index:1;max-width:850px;margin:auto;padding:28px 18px 60px;text-align:center}
+.tag{letter-spacing:4px;color:var(--gold);font-size:.8rem}.hero{padding:45px 18px 28px}.crown{font-size:3rem;filter:drop-shadow(0 0 15px #ffb6d5)}
+h1{font-size:clamp(2.5rem,9vw,5rem);line-height:1.1;margin:12px 0;color:#ffd2e5;text-shadow:0 0 25px #ff7eb7}
+h2{font-size:clamp(1.5rem,5vw,2.3rem);color:var(--gold);margin:8px 0 18px}
+p{line-height:1.9}.intro{font-size:1.1rem;color:#f9eaf5;max-width:650px;margin:18px auto}
+button{border:0;border-radius:999px;padding:14px 25px;font-size:1rem;font-weight:700;cursor:pointer;color:#492345;background:linear-gradient(135deg,#ffe6a7,#ffafd0);box-shadow:0 8px 28px #ff8fbd55;margin:10px}
+button:hover{transform:translateY(-2px)}.panel{margin:22px auto;padding:26px 22px;max-width:690px;border:1px solid #ffffff35;border-radius:25px;background:#ffffff12;backdrop-filter:blur(10px);box-shadow:0 15px 45px #09041455}
+.hidden{display:none}.cake{font-size:5rem;animation:bob 2s infinite ease-in-out}.cake span{display:block;font-size:1rem;color:#ffe7f1}
+@keyframes bob{50%{transform:translateY(-9px)}}.wish{font-size:1.1rem;color:#fff0f7}.wish strong{color:#ffe3a6}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:20px}.tile{padding:18px;border-radius:18px;background:#ffffff12;border:1px solid #ffffff20}.tile b{display:block;color:#ffd2e5;margin-bottom:6px}
+footer{margin-top:35px;color:#e8cfe4;font-size:.9rem}.heart{color:#ff9bc8}
+.float{position:fixed;bottom:-40px;z-index:0;animation:rise linear infinite;opacity:.7}@keyframes rise{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+#musicNote{font-size:.85rem;color:#e9d5eb}
+</style>
+</head>
+<body>
+<canvas id="confetti"></canvas>
+<main class="wrap">
+ <section class="hero">
+  <div class="crown">👑</div><div class="tag">A LITTLE SURPRISE FOR YOU</div>
+  <h1>Happy Birthday</h1><h2>সুচিত্রা 💖</h2>
+  <p class="intro">আজকের দিনটা তোমার মতোই সুন্দর হোক। তোমার জন্য ছোট্ট একটা সারপ্রাইজ… ✨</p>
+  <button id="open">🎁 Open Your Surprise</button>
+ </section>
+ <section id="surprise" class="hidden">
+  <div class="panel">
+   <div class="cake">🎂<span>Make a wish!</span></div>
+   <h2>শুভ জন্মদিন, সুচিত্রা!</h2>
+   <p class="wish">তোমার জীবনের প্রতিটি সকাল শুরু হোক নতুন আশা নিয়ে, প্রতিটি দিন ভরে উঠুক হাসি আর আনন্দে। তোমার সব সুন্দর স্বপ্ন একে একে সত্যি হোক। জীবনের পথে সবসময় ভালো থেকো, সুস্থ থেকো, আর তোমার মিষ্টি হাসিটা কখনো হারিয়ে ফেলো না।</p>
+   <p class="wish"><strong>তোমার জন্য রইল অনেক অনেক শুভকামনা ও ভালোবাসা।</strong> 🌷</p>
+   <div class="grid">
+    <div class="tile">🌸<b>অনেক আনন্দ</b>প্রতিটি দিন হোক রঙিন</div>
+    <div class="tile">⭐<b>অনেক সাফল্য</b>স্বপ্নগুলো ছুঁয়ে যাক আকাশ</div>
+    <div class="tile">🦋<b>অনেক শান্তি</b>মন ভরে থাকুক ভালো লাগায়</div>
+   </div>
+  </div>
+  <div class="panel"><h2>একটা ছোট্ট Birthday Wish 🎀</h2><p class="wish">আজ শুধু কেক কাটা বা উপহার পাওয়ার দিন নয়—আজ সেই মানুষটার দিন, যে পৃথিবীকে নিজের মতো করে একটু সুন্দর করে তোলে। <strong>শুভ জন্মদিন, Suchitra!</strong></p><div style="font-size:2rem">💗 🌷 💗 🌷 💗</div></div>
+ </section>
+ <section class="panel" style="margin-top:12px">
+  <div style="font-size:2rem">🎈 ✨ 🎈</div><p>১৬ ডিসেম্বর — তোমার বিশেষ দিন</p>
+  <button id="music">🎵 Play Birthday Tune</button>
+  <p id="musicNote">বাটনে চাপ দিলে মিষ্টি একটি সুর বাজবে।</p>
+ </section>
+ <footer>Made with <span class="heart">♥</span> especially for Suchitra<br>16 December 🎂</footer>
+</main>
+<script>
+const openBtn=document.getElementById('open'),surprise=document.getElementById('surprise');
+openBtn.addEventListener('click',()=>{surprise.classList.remove('hidden');openBtn.textContent='💖 Surprise Opened!';burst();});
+const c=document.getElementById('confetti'),ctx=c.getContext('2d');let pieces=[];
+function resize(){c.width=innerWidth;c.height=innerHeight}addEventListener('resize',resize);resize();
+function burst(){for(let i=0;i<170;i++)pieces.push({x:innerWidth/2,y:innerHeight*.3,vx:(Math.random()-.5)*9,vy:Math.random()*-9-2,g:.16,s:3+Math.random()*5,life:130,h:Math.random()*360});}
+function draw(){ctx.clearRect(0,0,c.width,c.height);pieces=pieces.filter(p=>p.life-->0);for(const p of pieces){p.x+=p.vx;p.y+=p.vy;p.vy+=p.g;ctx.fillStyle=`hsl(${p.h},90%,75%)`;ctx.fillRect(p.x,p.y,p.s,p.s)}requestAnimationFrame(draw)}draw();
+for(let i=0;i<18;i++){let e=document.createElement('div');e.className='float';e.textContent=['💗','✨','🌸','🎈'][i%4];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(9+Math.random()*12)+'s';e.style.animationDelay=(-Math.random()*15)+'s';e.style.fontSize=(18+Math.random()*22)+'px';document.body.appendChild(e)}
+let audio,osc,gain;
+document.getElementById('music').addEventListener('click',()=>{try{audio=audio||new (window.AudioContext||window.webkitAudioContext)();if(audio.state==='suspended')audio.resume();let notes=[523.25,523.25,587.33,523.25,698.46,659.25,523.25,523.25,587.33,523.25,783.99,698.46];let t=audio.currentTime;notes.forEach((n,i)=>{let o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=n;g.gain.setValueAtTime(.0001,t+i*.34);g.gain.exponentialRampToValueAtTime(.11,t+i*.34+.03);g.gain.exponentialRampToValueAtTime(.0001,t+i*.34+.29);o.connect(g);g.connect(audio.destination);o.start(t+i*.34);o.stop(t+i*.34+.3)});document.getElementById('musicNote').textContent='🎶 Birthday melody is playing!'}catch(e){document.getElementById('musicNote').textContent='এই ব্রাউজারে অডিও চালু করা যায়নি।'}});
+</script>
+</body></html>
